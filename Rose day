@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Supriya 🌹</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffd6e8, #fff0f6);
+      font-family: 'Segoe UI', cursive;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }.card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 20px;
+  padding: 30px 25px;
+  max-width: 380px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  animation: fadeIn 1.2s ease;
+}
+
+h1 {
+  color: #e6397e;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.rose {
+  font-size: 60px;
+  animation: float 3s ease-in-out infinite;
+  margin-bottom: 10px;
+}
+
+.btns {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.yes {
+  background: #ff4d8d;
+  color: white;
+}
+
+.no {
+  background: #eee;
+}
+
+.hidden { display: none; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+  </style>
+</head>
+<body>  <div class="card" id="question">
+    <div class="rose">🌹</div>
+    <h1>Supriya Lama</h1>
+    <p>
+      On this Rose Day, I have one question<br />
+      straight from my heart.
+    </p>
+    <h3>Will you be my Valentine?</h3>
+    <div class="btns">
+      <button class="yes" onclick="yesClicked()">Yes 💗</button>
+      <button class="no" onclick="noClicked()">No 🙃</button>
+    </div>
+  </div>  <div class="card hidden" id="yes">
+    <div class="rose">🌹🌹🌹</div>
+    <h1>I love you, Supriya</h1>
+    <p>
+      Every time I think of you, my world feels softer,
+      warmer, and brighter. You make ordinary days feel
+      special just by being you.
+      <br /><br />
+      This rose is just a small symbol of how much you
+      mean to me. I choose you, today and always.
+    </p>
+    <p><b>— Akhil Shakya</b></p>
+  </div>  <div class="card hidden" id="no">
+    <h1>⚠ Error</h1>
+    <p>
+      Impossible choice detected.
+      <br /><br />
+      God said you gotta be
+      <b>Akhil's Valentine</b> 💘
+    </p>
+    <button class="yes" onclick="reset()">Try again 😌</button>
+  </div>  <script>
+    function yesClicked() {
+      document.getElementById('question').classList.add('hidden');
+      document.getElementById('yes').classList.remove('hidden');
+    }
+
+    function noClicked() {
+      document.getElementById('question').classList.add('hidden');
+      document.getElementById('no').classList.remove('hidden');
+    }
+
+    function reset() {
+      document.getElementById('no').classList.add('hidden');
+      document.getElementById('question').classList.remove('hidden');
+    }
+  </script></body>
+</html>
